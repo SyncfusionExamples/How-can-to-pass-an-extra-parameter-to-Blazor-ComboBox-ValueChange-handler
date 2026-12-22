@@ -4,7 +4,7 @@
     <ComboBoxEvents TValue="string" TItem="GameFields" ValueChange='((e) => OnChange(e, "ComboBox1"))' />
     <ComboBoxFieldSettings Text="Text" Value="ID" />
 </SfComboBox>
-
+<br/><br/>
 <SfComboBox ID="ComboBox2" TValue="string" TItem="GameFields" PopupHeight="230px" Placeholder="Select a game" DataSource="@Games">
     <ComboBoxEvents TValue="string" TItem="GameFields" ValueChange='((e) => OnChange(e, "ComboBox2"))' />
     <ComboBoxFieldSettings Text="Text" Value="ID" />
@@ -33,6 +33,6 @@
 
     public void OnChange(Syncfusion.Blazor.DropDowns.ChangeEventArgs<string, GameFields> args, string id)
     {
-
+        
     }
 }
